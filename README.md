@@ -151,56 +151,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=o6_cQg1x1XE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876768&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876768&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=o6_cQg1x1XE&title=Top+Banker+Warns+AI+Threatens+ENTIRE+Financial+System&lang=en&timestamp=1795947645&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=885">
+          <img src="https://ytcards.demolab.com/?id=o6_cQg1x1XE&title=Top+Banker+Warns+AI+Threatens+ENTIRE+Financial+System&lang=en&timestamp=1795947645&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=885" alt="Top Banker Warns AI Threatens ENTIRE Financial System" title="Top Banker Warns AI Threatens ENTIRE Financial System">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869568&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
-          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869568&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969245&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
+          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969245&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Physics' Biggest Problem?" title="Did AI Just Solve Physics' Biggest Problem?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oxSix8fTWfk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=12jzvIkIPMA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795923568&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1655">
-          <img src="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795923568&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1655" alt="While Everyone's Concerned About AI, Something Worse Has Already Begun.." title="While Everyone's Concerned About AI, Something Worse Has Already Begun..">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=12jzvIkIPMA&title=EMMA+AI%3A+GLITCHES+ON+COMMAND.+nuance+conversation&lang=en&timestamp=1795972845&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=887">
+          <img src="https://ytcards.demolab.com/?id=12jzvIkIPMA&title=EMMA+AI%3A+GLITCHES+ON+COMMAND.+nuance+conversation&lang=en&timestamp=1795972845&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=887" alt="EMMA AI: GLITCHES ON COMMAND. nuance conversation" title="EMMA AI: GLITCHES ON COMMAND. nuance conversation">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uBfhN5DupH0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=k52YjQgcRdk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uBfhN5DupH0&title=AI+Training+Module+1+complete+Solved+%7C+Artificial+Intelligence+Training+Module+1%7C&lang=en&timestamp=1795931728&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=498">
-          <img src="https://ytcards.demolab.com/?id=uBfhN5DupH0&title=AI+Training+Module+1+complete+Solved+%7C+Artificial+Intelligence+Training+Module+1%7C&lang=en&timestamp=1795931728&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=498" alt="AI Training Module 1 complete Solved | Artificial Intelligence Training Module 1|" title="AI Training Module 1 complete Solved | Artificial Intelligence Training Module 1|">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=k52YjQgcRdk&title=AI+Is+Pissing+Off+Big+Pharma%E2%80%A6+And+It%27s+Only+Getting+Started%21&lang=en&timestamp=1795954845&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1165">
+          <img src="https://ytcards.demolab.com/?id=k52YjQgcRdk&title=AI+Is+Pissing+Off+Big+Pharma%E2%80%A6+And+It%27s+Only+Getting+Started%21&lang=en&timestamp=1795954845&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1165" alt="AI Is Pissing Off Big Pharma… And It's Only Getting Started!" title="AI Is Pissing Off Big Pharma… And It's Only Getting Started!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=0AvwrGYlG_M" target="_blank">
+      <a href="https://www.youtube.com/watch?v=V6yVZbr5794" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795891168&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1576">
-          <img src="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795891168&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1576" alt="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years" title="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V6yVZbr5794&title=The+Big+AI+Lie&lang=en&timestamp=1795947645&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=773">
+          <img src="https://ytcards.demolab.com/?id=V6yVZbr5794&title=The+Big+AI+Lie&lang=en&timestamp=1795947645&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=773" alt="The Big AI Lie" title="The Big AI Lie">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
+      <a href="https://www.youtube.com/watch?v=z6ZcOw1KHZA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Aging+Reversed+in+3+Humans%2C+%2486T+Economy%2C+Cancer+Cure+w%2F+David+Sinclair+%7C+EP+317&lang=en&timestamp=1795883968&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
-          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Aging+Reversed+in+3+Humans%2C+%2486T+Economy%2C+Cancer+Cure+w%2F+David+Sinclair+%7C+EP+317&lang=en&timestamp=1795883968&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="Longevity Update: Aging Reversed in 3 Humans, $86T Economy, Cancer Cure w/ David Sinclair | EP 317" title="Longevity Update: Aging Reversed in 3 Humans, $86T Economy, Cancer Cure w/ David Sinclair | EP 317">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=z6ZcOw1KHZA&title=Germany+SHUTS+Google+Out+of+Government+AI+-+Lidl%27s+Owner+GETS+a+Piece+of+%E2%82%AC250+Million&lang=en&timestamp=1795976445&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=435">
+          <img src="https://ytcards.demolab.com/?id=z6ZcOw1KHZA&title=Germany+SHUTS+Google+Out+of+Government+AI+-+Lidl%27s+Owner+GETS+a+Piece+of+%E2%82%AC250+Million&lang=en&timestamp=1795976445&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=435" alt="Germany SHUTS Google Out of Government AI - Lidl's Owner GETS a Piece of €250 Million" title="Germany SHUTS Google Out of Government AI - Lidl's Owner GETS a Piece of €250 Million">
         </picture>
       </a>
     </td>
