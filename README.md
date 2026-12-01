@@ -152,56 +152,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=o6_cQg1x1XE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=zvyhE9IJUAI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=o6_cQg1x1XE&title=Top+Banker+Warns+AI+Threatens+ENTIRE+Financial+System&lang=en&timestamp=1795947645&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=885">
-          <img src="https://ytcards.demolab.com/?id=o6_cQg1x1XE&title=Top+Banker+Warns+AI+Threatens+ENTIRE+Financial+System&lang=en&timestamp=1795947645&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=885" alt="Top Banker Warns AI Threatens ENTIRE Financial System" title="Top Banker Warns AI Threatens ENTIRE Financial System">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zvyhE9IJUAI&title=Ivy+League+school+rocked+by+%E2%80%98messy%E2%80%99+AI+scandal&lang=en&timestamp=1796062527&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=398">
+          <img src="https://ytcards.demolab.com/?id=zvyhE9IJUAI&title=Ivy+League+school+rocked+by+%E2%80%98messy%E2%80%99+AI+scandal&lang=en&timestamp=1796062527&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=398" alt="Ivy League school rocked by ‘messy’ AI scandal" title="Ivy League school rocked by ‘messy’ AI scandal">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7AL-SwEG0PQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969245&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
-          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969245&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Physics' Biggest Problem?" title="Did AI Just Solve Physics' Biggest Problem?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7AL-SwEG0PQ&title=A+Brief+History+of+Artificial+Intelligence+%E2%80%A2+Tim+Berglund+%E2%80%A2+GOTO+Copenhagen+2026&lang=en&timestamp=1796130927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3406">
+          <img src="https://ytcards.demolab.com/?id=7AL-SwEG0PQ&title=A+Brief+History+of+Artificial+Intelligence+%E2%80%A2+Tim+Berglund+%E2%80%A2+GOTO+Copenhagen+2026&lang=en&timestamp=1796130927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3406" alt="A Brief History of Artificial Intelligence • Tim Berglund • GOTO Copenhagen 2026" title="A Brief History of Artificial Intelligence • Tim Berglund • GOTO Copenhagen 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=12jzvIkIPMA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MGOe2UsF94k" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=12jzvIkIPMA&title=EMMA+AI%3A+GLITCHES+ON+COMMAND.+nuance+conversation&lang=en&timestamp=1795972845&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=887">
-          <img src="https://ytcards.demolab.com/?id=12jzvIkIPMA&title=EMMA+AI%3A+GLITCHES+ON+COMMAND.+nuance+conversation&lang=en&timestamp=1795972845&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=887" alt="EMMA AI: GLITCHES ON COMMAND. nuance conversation" title="EMMA AI: GLITCHES ON COMMAND. nuance conversation">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MGOe2UsF94k&title=Trump%E2%80%99s+trying+to+make+%E2%80%98SI%E2%80%99+happen.+Enten+sees+if+it%E2%80%99s+sticking&lang=en&timestamp=1796051727&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=553">
+          <img src="https://ytcards.demolab.com/?id=MGOe2UsF94k&title=Trump%E2%80%99s+trying+to+make+%E2%80%98SI%E2%80%99+happen.+Enten+sees+if+it%E2%80%99s+sticking&lang=en&timestamp=1796051727&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=553" alt="Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking" title="Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=k52YjQgcRdk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=fVa4583Iopw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=k52YjQgcRdk&title=AI+Is+Pissing+Off+Big+Pharma%E2%80%A6+And+It%27s+Only+Getting+Started%21&lang=en&timestamp=1795954845&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1165">
-          <img src="https://ytcards.demolab.com/?id=k52YjQgcRdk&title=AI+Is+Pissing+Off+Big+Pharma%E2%80%A6+And+It%27s+Only+Getting+Started%21&lang=en&timestamp=1795954845&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1165" alt="AI Is Pissing Off Big Pharma… And It's Only Getting Started!" title="AI Is Pissing Off Big Pharma… And It's Only Getting Started!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=fVa4583Iopw&title=Anthropic+CEO+calls+for+new+AI+guardrails%2C+signals+slowdown+of+future+models&lang=en&timestamp=1796058927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=167">
+          <img src="https://ytcards.demolab.com/?id=fVa4583Iopw&title=Anthropic+CEO+calls+for+new+AI+guardrails%2C+signals+slowdown+of+future+models&lang=en&timestamp=1796058927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=167" alt="Anthropic CEO calls for new AI guardrails, signals slowdown of future models" title="Anthropic CEO calls for new AI guardrails, signals slowdown of future models">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=V6yVZbr5794" target="_blank">
+      <a href="https://www.youtube.com/watch?v=jq6y5eIVJzc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V6yVZbr5794&title=The+Big+AI+Lie&lang=en&timestamp=1795947645&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=773">
-          <img src="https://ytcards.demolab.com/?id=V6yVZbr5794&title=The+Big+AI+Lie&lang=en&timestamp=1795947645&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=773" alt="The Big AI Lie" title="The Big AI Lie">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jq6y5eIVJzc&title=Introduction+to+Artificial+Intelligence+%28AI%29+%26+Its+Evolution+%7C+AI+Masterclass&lang=en&timestamp=1796134527&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4082">
+          <img src="https://ytcards.demolab.com/?id=jq6y5eIVJzc&title=Introduction+to+Artificial+Intelligence+%28AI%29+%26+Its+Evolution+%7C+AI+Masterclass&lang=en&timestamp=1796134527&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4082" alt="Introduction to Artificial Intelligence (AI) & Its Evolution | AI Masterclass" title="Introduction to Artificial Intelligence (AI) & Its Evolution | AI Masterclass">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=z6ZcOw1KHZA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=hYFL1bLT2LY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=z6ZcOw1KHZA&title=Germany+SHUTS+Google+Out+of+Government+AI+-+Lidl%27s+Owner+GETS+a+Piece+of+%E2%82%AC250+Million&lang=en&timestamp=1795976445&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=435">
-          <img src="https://ytcards.demolab.com/?id=z6ZcOw1KHZA&title=Germany+SHUTS+Google+Out+of+Government+AI+-+Lidl%27s+Owner+GETS+a+Piece+of+%E2%82%AC250+Million&lang=en&timestamp=1795976445&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=435" alt="Germany SHUTS Google Out of Government AI - Lidl's Owner GETS a Piece of €250 Million" title="Germany SHUTS Google Out of Government AI - Lidl's Owner GETS a Piece of €250 Million">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hYFL1bLT2LY&title=WHEN+AI+BECOMES+YOUR+BEST+FRIEND&lang=en&timestamp=1796084127&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=756">
+          <img src="https://ytcards.demolab.com/?id=hYFL1bLT2LY&title=WHEN+AI+BECOMES+YOUR+BEST+FRIEND&lang=en&timestamp=1796084127&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=756" alt="WHEN AI BECOMES YOUR BEST FRIEND" title="WHEN AI BECOMES YOUR BEST FRIEND">
         </picture>
       </a>
     </td>
