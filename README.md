@@ -153,56 +153,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=zvyhE9IJUAI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ivRHfOZ6soM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zvyhE9IJUAI&title=Ivy+League+school+rocked+by+%E2%80%98messy%E2%80%99+AI+scandal&lang=en&timestamp=1796062527&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=398">
-          <img src="https://ytcards.demolab.com/?id=zvyhE9IJUAI&title=Ivy+League+school+rocked+by+%E2%80%98messy%E2%80%99+AI+scandal&lang=en&timestamp=1796062527&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=398" alt="Ivy League school rocked by ‘messy’ AI scandal" title="Ivy League school rocked by ‘messy’ AI scandal">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796158629&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1157">
+          <img src="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796158629&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1157" alt="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;" title="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7AL-SwEG0PQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=69lmLakvDdE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7AL-SwEG0PQ&title=A+Brief+History+of+Artificial+Intelligence+%E2%80%A2+Tim+Berglund+%E2%80%A2+GOTO+Copenhagen+2026&lang=en&timestamp=1796130927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3406">
-          <img src="https://ytcards.demolab.com/?id=7AL-SwEG0PQ&title=A+Brief+History+of+Artificial+Intelligence+%E2%80%A2+Tim+Berglund+%E2%80%A2+GOTO+Copenhagen+2026&lang=en&timestamp=1796130927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3406" alt="A Brief History of Artificial Intelligence • Tim Berglund • GOTO Copenhagen 2026" title="A Brief History of Artificial Intelligence • Tim Berglund • GOTO Copenhagen 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Threat+of+Superintelligent+AI+and+the+Future+of+Human+Civilization+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796158629&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13202">
+          <img src="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Threat+of+Superintelligent+AI+and+the+Future+of+Human+Civilization+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796158629&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=13202" alt="Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506" title="Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=MGOe2UsF94k" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UQe3EIXe22U" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MGOe2UsF94k&title=Trump%E2%80%99s+trying+to+make+%E2%80%98SI%E2%80%99+happen.+Enten+sees+if+it%E2%80%99s+sticking&lang=en&timestamp=1796051727&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=553">
-          <img src="https://ytcards.demolab.com/?id=MGOe2UsF94k&title=Trump%E2%80%99s+trying+to+make+%E2%80%98SI%E2%80%99+happen.+Enten+sees+if+it%E2%80%99s+sticking&lang=en&timestamp=1796051727&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=553" alt="Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking" title="Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UQe3EIXe22U&title=AI+Is+Changing+FAST+%2825+Wild+New+Breakthroughs%29&lang=en&timestamp=1796158629&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1277">
+          <img src="https://ytcards.demolab.com/?id=UQe3EIXe22U&title=AI+Is+Changing+FAST+%2825+Wild+New+Breakthroughs%29&lang=en&timestamp=1796158629&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1277" alt="AI Is Changing FAST (25 Wild New Breakthroughs)" title="AI Is Changing FAST (25 Wild New Breakthroughs)">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=fVa4583Iopw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UllKnzhjBo4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=fVa4583Iopw&title=Anthropic+CEO+calls+for+new+AI+guardrails%2C+signals+slowdown+of+future+models&lang=en&timestamp=1796058927&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=167">
-          <img src="https://ytcards.demolab.com/?id=fVa4583Iopw&title=Anthropic+CEO+calls+for+new+AI+guardrails%2C+signals+slowdown+of+future+models&lang=en&timestamp=1796058927&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=167" alt="Anthropic CEO calls for new AI guardrails, signals slowdown of future models" title="Anthropic CEO calls for new AI guardrails, signals slowdown of future models">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=Are+Tech+Giants+Secretly+Losing+Control+of+Their+Own+AI%3F+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796158629&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3210">
+          <img src="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=Are+Tech+Giants+Secretly+Losing+Control+of+Their+Own+AI%3F+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796158629&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3210" alt="Are Tech Giants Secretly Losing Control of Their Own AI? | Episode 1 | Future Curious" title="Are Tech Giants Secretly Losing Control of Their Own AI? | Episode 1 | Future Curious">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=jq6y5eIVJzc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tzKZ0GBqbNU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jq6y5eIVJzc&title=Introduction+to+Artificial+Intelligence+%28AI%29+%26+Its+Evolution+%7C+AI+Masterclass&lang=en&timestamp=1796134527&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4082">
-          <img src="https://ytcards.demolab.com/?id=jq6y5eIVJzc&title=Introduction+to+Artificial+Intelligence+%28AI%29+%26+Its+Evolution+%7C+AI+Masterclass&lang=en&timestamp=1796134527&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4082" alt="Introduction to Artificial Intelligence (AI) & Its Evolution | AI Masterclass" title="Introduction to Artificial Intelligence (AI) & Its Evolution | AI Masterclass">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796223429&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1660">
+          <img src="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796223429&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1660" alt="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26" title="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=hYFL1bLT2LY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=a4ATpkLfNpY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hYFL1bLT2LY&title=WHEN+AI+BECOMES+YOUR+BEST+FRIEND&lang=en&timestamp=1796084127&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=756">
-          <img src="https://ytcards.demolab.com/?id=hYFL1bLT2LY&title=WHEN+AI+BECOMES+YOUR+BEST+FRIEND&lang=en&timestamp=1796084127&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=756" alt="WHEN AI BECOMES YOUR BEST FRIEND" title="WHEN AI BECOMES YOUR BEST FRIEND">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796158629&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1437">
+          <img src="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796158629&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1437" alt="AI Is WORSE Than We Thought" title="AI Is WORSE Than We Thought">
         </picture>
       </a>
     </td>
