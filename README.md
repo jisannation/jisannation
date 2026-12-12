@@ -157,56 +157,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Vt_CZ2Qus9I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SX5bS9kyXn0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796787403&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=537">
-          <img src="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796787403&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=537" alt="AI agents communicating in a language we don’t understand: Microsoft" title="AI agents communicating in a language we don’t understand: Microsoft">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797045409&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=549">
+          <img src="https://ytcards.demolab.com/?id=SX5bS9kyXn0&title=Water%2C+food%2C+or+electrical+cyber+disruption+possible+in+next+60+days%3A+Microsoft&lang=en&timestamp=1797045409&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=549" alt="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft" title="Water, food, or electrical cyber disruption possible in next 60 days: Microsoft">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KQTZVuQZ-fU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7AxuYftaTL4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796751403&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1481">
-          <img src="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796751403&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1481" alt="Microsoft president's AI warning & other top stories | Dec. 8" title="Microsoft president's AI warning & other top stories | Dec. 8">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797031009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=8764">
+          <img src="https://ytcards.demolab.com/?id=7AxuYftaTL4&title=Claude+Model+8%3F+GPT-6.3+Astra%2C+RSI%2C+AI+Misalignment+%26+More+%7C+This+Week+in+AI+LIVE&lang=en&timestamp=1797031009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=8764" alt="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE" title="Claude Model 8? GPT-6.3 Astra, RSI, AI Misalignment & More | This Week in AI LIVE">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ReNp2URKqX8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RK16wu6RoLk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796769403&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=26">
-          <img src="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796769403&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=26" alt="Microsoft warns against AI" title="Microsoft warns against AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797031009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=544">
+          <img src="https://ytcards.demolab.com/?id=RK16wu6RoLk&title=We+are+close+to+the+point+of+no+return%3A+AI+expert&lang=en&timestamp=1797031009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=544" alt="We are close to the point of no return: AI expert" title="We are close to the point of no return: AI expert">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Afjg2MpTJ8Q" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2RXplxQB1wQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796758603&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=707">
-          <img src="https://ytcards.demolab.com/?id=Afjg2MpTJ8Q&title=I+Interviewed+Nora%2C+the+AI%2C+And+She+Said+This+Is+The+Best+Country+To+Move+To+And+Why%21&lang=en&timestamp=1796758603&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=707" alt="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!" title="I Interviewed Nora, the AI, And She Said This Is The Best Country To Move To And Why!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797020209&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1020">
+          <img src="https://ytcards.demolab.com/?id=2RXplxQB1wQ&title=The+REAL+Artificial+Intelligence+%21%21%21&lang=en&timestamp=1797020209&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1020" alt="The REAL Artificial Intelligence !!!" title="The REAL Artificial Intelligence !!!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=OG4FpPTiM2w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ghz5sBj943c" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits%21%21&lang=en&timestamp=1796755003&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1365">
-          <img src="https://ytcards.demolab.com/?id=OG4FpPTiM2w&title=Trump+PANICS+As+Dem+AGs+UNLEASH+BILLION-DOLLAR+Lawsuits%21%21&lang=en&timestamp=1796755003&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1365" alt="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits!!" title="Trump PANICS As Dem AGs UNLEASH BILLION-DOLLAR Lawsuits!!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ghz5sBj943c&title=37+Jobs+AI+Can+Do+on+Your+Own+Computer&lang=en&timestamp=1797020209&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=877">
+          <img src="https://ytcards.demolab.com/?id=ghz5sBj943c&title=37+Jobs+AI+Can+Do+on+Your+Own+Computer&lang=en&timestamp=1797020209&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=877" alt="37 Jobs AI Can Do on Your Own Computer" title="37 Jobs AI Can Do on Your Own Computer">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=c3p-DSKf3yo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=5gE84NszBdE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=c3p-DSKf3yo&title=Brandon+Sanderson+Solves+the+AI+Problem&lang=en&timestamp=1796751403&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=383">
-          <img src="https://ytcards.demolab.com/?id=c3p-DSKf3yo&title=Brandon+Sanderson+Solves+the+AI+Problem&lang=en&timestamp=1796751403&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=383" alt="Brandon Sanderson Solves the AI Problem" title="Brandon Sanderson Solves the AI Problem">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5gE84NszBdE&title=Google+Is+Winning+the+AI+Race+and+Nobody+Noticed&lang=en&timestamp=1797013009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=932">
+          <img src="https://ytcards.demolab.com/?id=5gE84NszBdE&title=Google+Is+Winning+the+AI+Race+and+Nobody+Noticed&lang=en&timestamp=1797013009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=932" alt="Google Is Winning the AI Race and Nobody Noticed" title="Google Is Winning the AI Race and Nobody Noticed">
         </picture>
       </a>
     </td>
