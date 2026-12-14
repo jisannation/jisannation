@@ -159,56 +159,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UgOABe8zCOA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=q0t_DRKtg48" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UgOABe8zCOA&title=The+Future+of+AI+Is+Terrifying+%28Unless+You+Understand+THIS%29&lang=en&timestamp=1797086451&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=655">
-          <img src="https://ytcards.demolab.com/?id=UgOABe8zCOA&title=The+Future+of+AI+Is+Terrifying+%28Unless+You+Understand+THIS%29&lang=en&timestamp=1797086451&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=655" alt="The Future of AI Is Terrifying (Unless You Understand THIS)" title="The Future of AI Is Terrifying (Unless You Understand THIS)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797207653&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
+          <img src="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797207653&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="US and China need to agree on human control over AI: John Lyons | ABC NEWS" title="US and China need to agree on human control over AI: John Lyons | ABC NEWS">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=kQNJqIlaAUc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Q2CkSx67tgc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kQNJqIlaAUc&title=MIT+Just+Discovered+How+AI+Actually+Ends&lang=en&timestamp=1797111651&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1017">
-          <img src="https://ytcards.demolab.com/?id=kQNJqIlaAUc&title=MIT+Just+Discovered+How+AI+Actually+Ends&lang=en&timestamp=1797111651&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1017" alt="MIT Just Discovered How AI Actually Ends" title="MIT Just Discovered How AI Actually Ends">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797182453&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1010">
+          <img src="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797182453&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1010" alt="The AI Creativity Crisis" title="The AI Creativity Crisis">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=GOuUdc4HP3A" target="_blank">
+      <a href="https://www.youtube.com/watch?v=S3NO9K2mSmU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GOuUdc4HP3A&title=He%27s+Interviewed+Presidents%E2%80%A6+Now+He%27s+Interviewing+AI&lang=en&timestamp=1797100851&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2815">
-          <img src="https://ytcards.demolab.com/?id=GOuUdc4HP3A&title=He%27s+Interviewed+Presidents%E2%80%A6+Now+He%27s+Interviewing+AI&lang=en&timestamp=1797100851&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2815" alt="He's Interviewed Presidents… Now He's Interviewing AI" title="He's Interviewed Presidents… Now He's Interviewing AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=S3NO9K2mSmU&title=Dario+Amodei%3A+The+60+Minutes+Interview&lang=en&timestamp=1797211253&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=821">
+          <img src="https://ytcards.demolab.com/?id=S3NO9K2mSmU&title=Dario+Amodei%3A+The+60+Minutes+Interview&lang=en&timestamp=1797211253&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=821" alt="Dario Amodei: The 60 Minutes Interview" title="Dario Amodei: The 60 Minutes Interview">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9S0QaGpLg60" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EsKs_ff0ZYY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9S0QaGpLg60&title=Is+China+Racing+to+Super-Intelligent+AI%3F+%7C+Richard+Hames+meets+Kyle+Chan&lang=en&timestamp=1797100851&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3174">
-          <img src="https://ytcards.demolab.com/?id=9S0QaGpLg60&title=Is+China+Racing+to+Super-Intelligent+AI%3F+%7C+Richard+Hames+meets+Kyle+Chan&lang=en&timestamp=1797100851&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3174" alt="Is China Racing to Super-Intelligent AI? | Richard Hames meets Kyle Chan" title="Is China Racing to Super-Intelligent AI? | Richard Hames meets Kyle Chan">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EsKs_ff0ZYY&title=13%2FDec%2F2026+-++AGI+realized+in+lab%2C+AGI+countdown%3D100%25+-+LifeArchitect.ai+LIVESTREAM&lang=en&timestamp=1797204053&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4282">
+          <img src="https://ytcards.demolab.com/?id=EsKs_ff0ZYY&title=13%2FDec%2F2026+-++AGI+realized+in+lab%2C+AGI+countdown%3D100%25+-+LifeArchitect.ai+LIVESTREAM&lang=en&timestamp=1797204053&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4282" alt="13/Dec/2026 -  AGI realized in lab, AGI countdown=100% - LifeArchitect.ai LIVESTREAM" title="13/Dec/2026 -  AGI realized in lab, AGI countdown=100% - LifeArchitect.ai LIVESTREAM">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oMPpA_5IiCk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=46j3jbAnIWU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oMPpA_5IiCk&title=Can+Congress+save+us+from+AI-pocalypse%3F&lang=en&timestamp=1797097251&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1438">
-          <img src="https://ytcards.demolab.com/?id=oMPpA_5IiCk&title=Can+Congress+save+us+from+AI-pocalypse%3F&lang=en&timestamp=1797097251&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1438" alt="Can Congress save us from AI-pocalypse?" title="Can Congress save us from AI-pocalypse?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797182453&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=579">
+          <img src="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797182453&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=579" alt="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks" title="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EXKHBtziSQw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=L9Fe8sOBQ38" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EXKHBtziSQw&title=AI+Advantage+LIVE+with+Tony+Robbins%2C+Dean+Graziosi+%26+Special+Guests&lang=en&timestamp=1797115251&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=21678">
-          <img src="https://ytcards.demolab.com/?id=EXKHBtziSQw&title=AI+Advantage+LIVE+with+Tony+Robbins%2C+Dean+Graziosi+%26+Special+Guests&lang=en&timestamp=1797115251&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=21678" alt="AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests" title="AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=L9Fe8sOBQ38&title=Tencent+WorkBuddy+Review%3A+I+Gave+AI+One+Task+to+Build+a+Full+Presentation&lang=en&timestamp=1797175253&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=577">
+          <img src="https://ytcards.demolab.com/?id=L9Fe8sOBQ38&title=Tencent+WorkBuddy+Review%3A+I+Gave+AI+One+Task+to+Build+a+Full+Presentation&lang=en&timestamp=1797175253&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=577" alt="Tencent WorkBuddy Review: I Gave AI One Task to Build a Full Presentation" title="Tencent WorkBuddy Review: I Gave AI One Task to Build a Full Presentation">
         </picture>
       </a>
     </td>
