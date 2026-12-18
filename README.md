@@ -160,56 +160,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=q0t_DRKtg48" target="_blank">
+      <a href="https://www.youtube.com/watch?v=OeiTFLfpvW8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797207653&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
-          <img src="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797207653&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="US and China need to agree on human control over AI: John Lyons | ABC NEWS" title="US and China need to agree on human control over AI: John Lyons | ABC NEWS">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797507874&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=875">
+          <img src="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797507874&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=875" alt="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things" title="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Q2CkSx67tgc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=irjDj72dBC8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797182453&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1010">
-          <img src="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797182453&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1010" alt="The AI Creativity Crisis" title="The AI Creativity Crisis">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=irjDj72dBC8&title=The+publishing+industry%27s+next+chapter%3A+How+AI+is+transforming+the+sector+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797540274&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=760">
+          <img src="https://ytcards.demolab.com/?id=irjDj72dBC8&title=The+publishing+industry%27s+next+chapter%3A+How+AI+is+transforming+the+sector+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797540274&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=760" alt="The publishing industry's next chapter: How AI is transforming the sector • FRANCE 24 English" title="The publishing industry's next chapter: How AI is transforming the sector • FRANCE 24 English">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=S3NO9K2mSmU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=xM-b6AS9Y-4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=S3NO9K2mSmU&title=Dario+Amodei%3A+The+60+Minutes+Interview&lang=en&timestamp=1797211253&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=821">
-          <img src="https://ytcards.demolab.com/?id=S3NO9K2mSmU&title=Dario+Amodei%3A+The+60+Minutes+Interview&lang=en&timestamp=1797211253&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=821" alt="Dario Amodei: The 60 Minutes Interview" title="Dario Amodei: The 60 Minutes Interview">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xM-b6AS9Y-4&title=The+Intelligence+Explosion+Is+Starting+to+Look+VERY+Real%E2%80%A6&lang=en&timestamp=1797522274&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=889">
+          <img src="https://ytcards.demolab.com/?id=xM-b6AS9Y-4&title=The+Intelligence+Explosion+Is+Starting+to+Look+VERY+Real%E2%80%A6&lang=en&timestamp=1797522274&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=889" alt="The Intelligence Explosion Is Starting to Look VERY Real…" title="The Intelligence Explosion Is Starting to Look VERY Real…">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EsKs_ff0ZYY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=oTWuSvzioWM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EsKs_ff0ZYY&title=13%2FDec%2F2026+-++AGI+realized+in+lab%2C+AGI+countdown%3D100%25+-+LifeArchitect.ai+LIVESTREAM&lang=en&timestamp=1797204053&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4282">
-          <img src="https://ytcards.demolab.com/?id=EsKs_ff0ZYY&title=13%2FDec%2F2026+-++AGI+realized+in+lab%2C+AGI+countdown%3D100%25+-+LifeArchitect.ai+LIVESTREAM&lang=en&timestamp=1797204053&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4282" alt="13/Dec/2026 -  AGI realized in lab, AGI countdown=100% - LifeArchitect.ai LIVESTREAM" title="13/Dec/2026 -  AGI realized in lab, AGI countdown=100% - LifeArchitect.ai LIVESTREAM">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oTWuSvzioWM&title=AI+Is+Making+You+DUMB%21%F0%9F%94%A5%F0%9F%94%A5%F0%9F%94%A5&lang=en&timestamp=1797525874&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=638">
+          <img src="https://ytcards.demolab.com/?id=oTWuSvzioWM&title=AI+Is+Making+You+DUMB%21%F0%9F%94%A5%F0%9F%94%A5%F0%9F%94%A5&lang=en&timestamp=1797525874&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=638" alt="AI Is Making You DUMB!🔥🔥🔥" title="AI Is Making You DUMB!🔥🔥🔥">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=46j3jbAnIWU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=BgVI3a-UPUU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797182453&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=579">
-          <img src="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797182453&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=579" alt="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks" title="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BgVI3a-UPUU&title=AI+Deals+Frenzy+Fuels+Stock+Rally&lang=en&timestamp=1797497074&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5768">
+          <img src="https://ytcards.demolab.com/?id=BgVI3a-UPUU&title=AI+Deals+Frenzy+Fuels+Stock+Rally&lang=en&timestamp=1797497074&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5768" alt="AI Deals Frenzy Fuels Stock Rally" title="AI Deals Frenzy Fuels Stock Rally">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=L9Fe8sOBQ38" target="_blank">
+      <a href="https://www.youtube.com/watch?v=iBg8EjqTL6w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=L9Fe8sOBQ38&title=Tencent+WorkBuddy+Review%3A+I+Gave+AI+One+Task+to+Build+a+Full+Presentation&lang=en&timestamp=1797175253&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=577">
-          <img src="https://ytcards.demolab.com/?id=L9Fe8sOBQ38&title=Tencent+WorkBuddy+Review%3A+I+Gave+AI+One+Task+to+Build+a+Full+Presentation&lang=en&timestamp=1797175253&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=577" alt="Tencent WorkBuddy Review: I Gave AI One Task to Build a Full Presentation" title="Tencent WorkBuddy Review: I Gave AI One Task to Build a Full Presentation">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iBg8EjqTL6w&title=A+Controversial+Trend+Prediction+for+2027&lang=en&timestamp=1797529474&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=662">
+          <img src="https://ytcards.demolab.com/?id=iBg8EjqTL6w&title=A+Controversial+Trend+Prediction+for+2027&lang=en&timestamp=1797529474&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=662" alt="A Controversial Trend Prediction for 2027" title="A Controversial Trend Prediction for 2027">
         </picture>
       </a>
     </td>
