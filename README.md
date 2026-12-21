@@ -161,56 +161,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=OeiTFLfpvW8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=U0V2hnxuZW4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797507874&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=875">
-          <img src="https://ytcards.demolab.com/?id=OeiTFLfpvW8&title=Andrew+Garfield+Laughs+Off+His+Fear+for+the+Future+of+AI%2C+Talks+Artificial+and+Wild+Things&lang=en&timestamp=1797507874&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=875" alt="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things" title="Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=Why+AI+Isn%27t+the+Real+Problem+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785515&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=704">
+          <img src="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=Why+AI+Isn%27t+the+Real+Problem+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785515&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=704" alt="Why AI Isn't the Real Problem | Abdul El-Sayed & Trevor Noah" title="Why AI Isn't the Real Problem | Abdul El-Sayed & Trevor Noah">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=irjDj72dBC8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=1GC0bXGmqZs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=irjDj72dBC8&title=The+publishing+industry%27s+next+chapter%3A+How+AI+is+transforming+the+sector+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797540274&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=760">
-          <img src="https://ytcards.demolab.com/?id=irjDj72dBC8&title=The+publishing+industry%27s+next+chapter%3A+How+AI+is+transforming+the+sector+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797540274&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=760" alt="The publishing industry's next chapter: How AI is transforming the sector • FRANCE 24 English" title="The publishing industry's next chapter: How AI is transforming the sector • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797781915&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=350">
+          <img src="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797781915&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=350" alt="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English" title="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=xM-b6AS9Y-4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VCc0MMd1SWw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xM-b6AS9Y-4&title=The+Intelligence+Explosion+Is+Starting+to+Look+VERY+Real%E2%80%A6&lang=en&timestamp=1797522274&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=889">
-          <img src="https://ytcards.demolab.com/?id=xM-b6AS9Y-4&title=The+Intelligence+Explosion+Is+Starting+to+Look+VERY+Real%E2%80%A6&lang=en&timestamp=1797522274&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=889" alt="The Intelligence Explosion Is Starting to Look VERY Real…" title="The Intelligence Explosion Is Starting to Look VERY Real…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796315&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1487">
+          <img src="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796315&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1487" alt="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron" title="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oTWuSvzioWM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tIbaq35JIe8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oTWuSvzioWM&title=AI+Is+Making+You+DUMB%21%F0%9F%94%A5%F0%9F%94%A5%F0%9F%94%A5&lang=en&timestamp=1797525874&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=638">
-          <img src="https://ytcards.demolab.com/?id=oTWuSvzioWM&title=AI+Is+Making+You+DUMB%21%F0%9F%94%A5%F0%9F%94%A5%F0%9F%94%A5&lang=en&timestamp=1797525874&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=638" alt="AI Is Making You DUMB!🔥🔥🔥" title="AI Is Making You DUMB!🔥🔥🔥">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771115&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=829">
+          <img src="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771115&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=829" alt="Open-Weight vs. Open-Source AI: What's the Difference?" title="Open-Weight vs. Open-Source AI: What's the Difference?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=BgVI3a-UPUU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=php2NhPfA5Q" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BgVI3a-UPUU&title=AI+Deals+Frenzy+Fuels+Stock+Rally&lang=en&timestamp=1797497074&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5768">
-          <img src="https://ytcards.demolab.com/?id=BgVI3a-UPUU&title=AI+Deals+Frenzy+Fuels+Stock+Rally&lang=en&timestamp=1797497074&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5768" alt="AI Deals Frenzy Fuels Stock Rally" title="AI Deals Frenzy Fuels Stock Rally">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797781915&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=67">
+          <img src="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797781915&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=67" alt="Warning on some toys powered by AI" title="Warning on some toys powered by AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=iBg8EjqTL6w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Qa7JJFpNnUk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iBg8EjqTL6w&title=A+Controversial+Trend+Prediction+for+2027&lang=en&timestamp=1797529474&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=662">
-          <img src="https://ytcards.demolab.com/?id=iBg8EjqTL6w&title=A+Controversial+Trend+Prediction+for+2027&lang=en&timestamp=1797529474&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=662" alt="A Controversial Trend Prediction for 2027" title="A Controversial Trend Prediction for 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778315&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=369">
+          <img src="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778315&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=369" alt="AI FDE: The Hottest AI Career of 2027" title="AI FDE: The Hottest AI Career of 2027">
         </picture>
       </a>
     </td>
