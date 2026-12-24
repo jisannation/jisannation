@@ -162,56 +162,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=U0V2hnxuZW4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UhdC60GeeBU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=Why+AI+Isn%27t+the+Real+Problem+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785515&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=704">
-          <img src="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=Why+AI+Isn%27t+the+Real+Problem+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785515&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=704" alt="Why AI Isn't the Real Problem | Abdul El-Sayed & Trevor Noah" title="Why AI Isn't the Real Problem | Abdul El-Sayed & Trevor Noah">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798032798&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=112">
+          <img src="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798032798&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=112" alt="MediaTek on the Future of Voice-Enabled AI in Client Computing" title="MediaTek on the Future of Voice-Enabled AI in Client Computing">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=1GC0bXGmqZs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797781915&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=350">
-          <img src="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797781915&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=350" alt="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English" title="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039998&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
+          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039998&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VCc0MMd1SWw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796315&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1487">
-          <img src="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796315&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1487" alt="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron" title="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798032798&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
+          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798032798&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tIbaq35JIe8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771115&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=829">
-          <img src="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771115&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=829" alt="Open-Weight vs. Open-Source AI: What's the Difference?" title="Open-Weight vs. Open-Source AI: What's the Difference?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039998&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
+          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039998&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=php2NhPfA5Q" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gRPKnmJwwek" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797781915&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=67">
-          <img src="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797781915&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=67" alt="Warning on some toys powered by AI" title="Warning on some toys powered by AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798025598&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3178">
+          <img src="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798025598&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3178" alt="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027" title="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Qa7JJFpNnUk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=BpaT7sd_lj4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778315&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=369">
-          <img src="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778315&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=369" alt="AI FDE: The Hottest AI Career of 2027" title="AI FDE: The Hottest AI Career of 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798050798&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=821">
+          <img src="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798050798&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=821" alt="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show" title="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show">
         </picture>
       </a>
     </td>
