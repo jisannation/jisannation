@@ -163,56 +163,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UhdC60GeeBU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AsiIya5HanU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798032798&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=112">
-          <img src="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798032798&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=112" alt="MediaTek on the Future of Voice-Enabled AI in Client Computing" title="MediaTek on the Future of Voice-Enabled AI in Client Computing">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798244229&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1607">
+          <img src="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798244229&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1607" alt="What to expect from AI in 2027" title="What to expect from AI in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ssV4K7wIlk4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039998&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
-          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798039998&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=LBC+reaction%3A+The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99&lang=en&timestamp=1798219029&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1751">
+          <img src="https://ytcards.demolab.com/?id=ssV4K7wIlk4&title=LBC+reaction%3A+The+King+warns+AI+could+%E2%80%98eclipse+the+light+of+humanity%E2%80%99&lang=en&timestamp=1798219029&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1751" alt="LBC reaction: The King warns AI could ‘eclipse the light of humanity’" title="LBC reaction: The King warns AI could ‘eclipse the light of humanity’">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=bPElp_fMrcY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798032798&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
-          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798032798&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bPElp_fMrcY&title=Therapist+claims+AI+STOLE+their+identity+in+SHOCKING+report&lang=en&timestamp=1798201029&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=591">
+          <img src="https://ytcards.demolab.com/?id=bPElp_fMrcY&title=Therapist+claims+AI+STOLE+their+identity+in+SHOCKING+report&lang=en&timestamp=1798201029&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=591" alt="Therapist claims AI STOLE their identity in SHOCKING report" title="Therapist claims AI STOLE their identity in SHOCKING report">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Najwlh1j2wM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039998&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
-          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798039998&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Najwlh1j2wM&title=King+Charles+devotes+Christmas+message+to+dangers+of+AI&lang=en&timestamp=1798233429&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=287">
+          <img src="https://ytcards.demolab.com/?id=Najwlh1j2wM&title=King+Charles+devotes+Christmas+message+to+dangers+of+AI&lang=en&timestamp=1798233429&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=287" alt="King Charles devotes Christmas message to dangers of AI" title="King Charles devotes Christmas message to dangers of AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gRPKnmJwwek" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UO-52B0O-hk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798025598&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3178">
-          <img src="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798025598&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3178" alt="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027" title="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258989&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=44">
+          <img src="https://ytcards.demolab.com/?id=UO-52B0O-hk&title=Pope+Leo+XIV+is+sounding+the+alarm+on+artificial+intelligence+risks+during+his+Christmas+address+Urb&lang=en&timestamp=1798258989&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=44" alt="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb" title="Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urb">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=BpaT7sd_lj4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Lu9BDYBUQrk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798050798&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=821">
-          <img src="https://ytcards.demolab.com/?id=BpaT7sd_lj4&title=AI+Nora+Got+Feisty+and+Dishonest+With+Me+and+That%27s+Scary+AF+%7C+The+Joy+Reid+Show&lang=en&timestamp=1798050798&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=821" alt="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show" title="AI Nora Got Feisty and Dishonest With Me and That's Scary AF | The Joy Reid Show">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798222629&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1452">
+          <img src="https://ytcards.demolab.com/?id=Lu9BDYBUQrk&title=2027+Will+Be+Brutal.+You+Need+To+Be+Ready%21&lang=en&timestamp=1798222629&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1452" alt="2027 Will Be Brutal. You Need To Be Ready!" title="2027 Will Be Brutal. You Need To Be Ready!">
         </picture>
       </a>
     </td>
