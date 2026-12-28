@@ -165,56 +165,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=N2xLK22bAhs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PwEQuQYn0ZY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798322573&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=499">
-          <img src="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798322573&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=499" alt="What Exactly Is Artificial Intelligence? And How Does It Really Work?" title="What Exactly Is Artificial Intelligence? And How Does It Really Work?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=The+dangers+of+AI+are+growing%2C+so+why+aren%E2%80%99t+we+slowing+down+the+AI+race%3F&lang=en&timestamp=1798403807&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=448">
+          <img src="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=The+dangers+of+AI+are+growing%2C+so+why+aren%E2%80%99t+we+slowing+down+the+AI+race%3F&lang=en&timestamp=1798403807&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=448" alt="The dangers of AI are growing, so why aren’t we slowing down the AI race?" title="The dangers of AI are growing, so why aren’t we slowing down the AI race?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QHnCyfTEmV4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=JB5VULMRP5I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798286573&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6408">
-          <img src="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798286573&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6408" alt="AI reports from 2026 | 60 Minutes Full Episodes" title="AI reports from 2026 | 60 Minutes Full Episodes">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798400207&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2826">
+          <img src="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798400207&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2826" alt="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026" title="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=8Wbm0avdtic" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AyG9y95ZJpk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798315373&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1639">
-          <img src="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798315373&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1639" alt="Artificial Intelligence Must Die." title="Artificial Intelligence Must Die.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798389407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
+          <img src="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798389407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders" title="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=T99XqdoOYKA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8VaxRMgN2EM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T99XqdoOYKA&title=Ex-Google+CEO%3A+No+One+Sees+How+Bad+This+Is+About+To+Get&lang=en&timestamp=1798304573&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1546">
-          <img src="https://ytcards.demolab.com/?id=T99XqdoOYKA&title=Ex-Google+CEO%3A+No+One+Sees+How+Bad+This+Is+About+To+Get&lang=en&timestamp=1798304573&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1546" alt="Ex-Google CEO: No One Sees How Bad This Is About To Get" title="Ex-Google CEO: No One Sees How Bad This Is About To Get">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798389407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=648">
+          <img src="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798389407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=648" alt="‘We can create beings that aren't the results of evolution’: Hinton on AI" title="‘We can create beings that aren't the results of evolution’: Hinton on AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=sKakSRGdYHs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UMSb_Ent454" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798279373&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=46">
-          <img src="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798279373&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=46" alt="Pope Leo warns about artificial intelligence in Christmas message" title="Pope Leo warns about artificial intelligence in Christmas message">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798389407&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1641">
+          <img src="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798389407&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1641" alt="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom" title="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=IGtJ_O40qXY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XRKvYDtPIO0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798311773&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2330">
-          <img src="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798311773&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2330" alt="The Best AI Is Being Kept From You Says Eric Weinstein" title="The Best AI Is Being Kept From You Says Eric Weinstein">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XRKvYDtPIO0&title=The+Best+Way+to+Run+Local+AI&lang=en&timestamp=1798360607&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=717">
+          <img src="https://ytcards.demolab.com/?id=XRKvYDtPIO0&title=The+Best+Way+to+Run+Local+AI&lang=en&timestamp=1798360607&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=717" alt="The Best Way to Run Local AI" title="The Best Way to Run Local AI">
         </picture>
       </a>
     </td>
