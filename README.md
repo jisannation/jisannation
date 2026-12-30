@@ -167,56 +167,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2sw2yBCiCWA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=nyCtDJn6ruM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798511805&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=564">
-          <img src="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798511805&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=564" alt="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT" title="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nyCtDJn6ruM&title=How+AI+Could+Actually+Become+Skynet+-+Year+by+Year+%282027%E2%80%932036%29&lang=en&timestamp=1798558918&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1511">
+          <img src="https://ytcards.demolab.com/?id=nyCtDJn6ruM&title=How+AI+Could+Actually+Become+Skynet+-+Year+by+Year+%282027%E2%80%932036%29&lang=en&timestamp=1798558918&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1511" alt="How AI Could Actually Become Skynet - Year by Year (2027–2036)" title="How AI Could Actually Become Skynet - Year by Year (2027–2036)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=q3MnMQ8ttLY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=7cwipM92sfQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798479405&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
-          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798479405&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1" title="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7cwipM92sfQ&title=Harvard+Just+Caught+AI+Lying+to+Every+Patient+in+America&lang=en&timestamp=1798573318&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1516">
+          <img src="https://ytcards.demolab.com/?id=7cwipM92sfQ&title=Harvard+Just+Caught+AI+Lying+to+Every+Patient+in+America&lang=en&timestamp=1798573318&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1516" alt="Harvard Just Caught AI Lying to Every Patient in America" title="Harvard Just Caught AI Lying to Every Patient in America">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Yw-A3DE1V0w" target="_blank">
+      <a href="https://www.youtube.com/watch?v=TiuKfaFcF7I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798461405&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1229">
-          <img src="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798461405&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1229" alt="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?" title="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TiuKfaFcF7I&title=AI+Is+On+the+Verge+of+a+Total+Explosion+%2815+Massive+Predictions+for+2027%29&lang=en&timestamp=1798562518&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1539">
+          <img src="https://ytcards.demolab.com/?id=TiuKfaFcF7I&title=AI+Is+On+the+Verge+of+a+Total+Explosion+%2815+Massive+Predictions+for+2027%29&lang=en&timestamp=1798562518&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1539" alt="AI Is On the Verge of a Total Explosion (15 Massive Predictions for 2027)" title="AI Is On the Verge of a Total Explosion (15 Massive Predictions for 2027)">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=qYXh93wBDEQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=xe19Wdcy14Y" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qYXh93wBDEQ&title=The+Art+of+Becoming+Dangerously+Self-Educated&lang=en&timestamp=1798468605&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=988">
-          <img src="https://ytcards.demolab.com/?id=qYXh93wBDEQ&title=The+Art+of+Becoming+Dangerously+Self-Educated&lang=en&timestamp=1798468605&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=988" alt="The Art of Becoming Dangerously Self-Educated" title="The Art of Becoming Dangerously Self-Educated">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xe19Wdcy14Y&title=What+Happens+After+2030%3F...Emma+Says+We+Just+Need+To+Accept+IT%21%21%3F+&lang=en&timestamp=1798566118&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3166">
+          <img src="https://ytcards.demolab.com/?id=xe19Wdcy14Y&title=What+Happens+After+2030%3F...Emma+Says+We+Just+Need+To+Accept+IT%21%21%3F+&lang=en&timestamp=1798566118&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3166" alt="What Happens After 2030?...Emma Says We Just Need To Accept IT!!? " title="What Happens After 2030?...Emma Says We Just Need To Accept IT!!? ">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SizP1QTbH-k" target="_blank">
+      <a href="https://www.youtube.com/watch?v=oLAM3V1InaE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SizP1QTbH-k&title=Dan+Niles%3A+The+AI+Reset+Is+Coming+In+Early+2027&lang=en&timestamp=1798490205&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3344">
-          <img src="https://ytcards.demolab.com/?id=SizP1QTbH-k&title=Dan+Niles%3A+The+AI+Reset+Is+Coming+In+Early+2027&lang=en&timestamp=1798490205&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3344" alt="Dan Niles: The AI Reset Is Coming In Early 2027" title="Dan Niles: The AI Reset Is Coming In Early 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oLAM3V1InaE&title=GPT-7+Is+Coming+%E2%80%94+OpenAI+Just+Revealed+7+Secret+AI+Models&lang=en&timestamp=1798555318&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2511">
+          <img src="https://ytcards.demolab.com/?id=oLAM3V1InaE&title=GPT-7+Is+Coming+%E2%80%94+OpenAI+Just+Revealed+7+Secret+AI+Models&lang=en&timestamp=1798555318&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2511" alt="GPT-7 Is Coming — OpenAI Just Revealed 7 Secret AI Models" title="GPT-7 Is Coming — OpenAI Just Revealed 7 Secret AI Models">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9E-AnoaiUOg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Y7LqSzkysgQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9E-AnoaiUOg&title=Why+the+AI+Age+Is+Bringing+Back+the+Unabomber&lang=en&timestamp=1798490205&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1867">
-          <img src="https://ytcards.demolab.com/?id=9E-AnoaiUOg&title=Why+the+AI+Age+Is+Bringing+Back+the+Unabomber&lang=en&timestamp=1798490205&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1867" alt="Why the AI Age Is Bringing Back the Unabomber" title="Why the AI Age Is Bringing Back the Unabomber">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Y7LqSzkysgQ&title=2026+Update&lang=en&timestamp=1798569718&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=82">
+          <img src="https://ytcards.demolab.com/?id=Y7LqSzkysgQ&title=2026+Update&lang=en&timestamp=1798569718&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=82" alt="2026 Update" title="2026 Update">
         </picture>
       </a>
     </td>
