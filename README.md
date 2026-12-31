@@ -168,56 +168,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nyCtDJn6ruM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=lWG8zCMhNQU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nyCtDJn6ruM&title=How+AI+Could+Actually+Become+Skynet+-+Year+by+Year+%282027%E2%80%932036%29&lang=en&timestamp=1798558918&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1511">
-          <img src="https://ytcards.demolab.com/?id=nyCtDJn6ruM&title=How+AI+Could+Actually+Become+Skynet+-+Year+by+Year+%282027%E2%80%932036%29&lang=en&timestamp=1798558918&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1511" alt="How AI Could Actually Become Skynet - Year by Year (2027–2036)" title="How AI Could Actually Become Skynet - Year by Year (2027–2036)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798634615&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
+          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798634615&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7cwipM92sfQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Qi1taQ35WyU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7cwipM92sfQ&title=Harvard+Just+Caught+AI+Lying+to+Every+Patient+in+America&lang=en&timestamp=1798573318&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1516">
-          <img src="https://ytcards.demolab.com/?id=7cwipM92sfQ&title=Harvard+Just+Caught+AI+Lying+to+Every+Patient+in+America&lang=en&timestamp=1798573318&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1516" alt="Harvard Just Caught AI Lying to Every Patient in America" title="Harvard Just Caught AI Lying to Every Patient in America">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Qi1taQ35WyU&title=Professional+Musician%27s+Thoughts+on+AI&lang=en&timestamp=1798656215&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=757">
+          <img src="https://ytcards.demolab.com/?id=Qi1taQ35WyU&title=Professional+Musician%27s+Thoughts+on+AI&lang=en&timestamp=1798656215&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=757" alt="Professional Musician's Thoughts on AI" title="Professional Musician's Thoughts on AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=TiuKfaFcF7I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wO71OzkQAQg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TiuKfaFcF7I&title=AI+Is+On+the+Verge+of+a+Total+Explosion+%2815+Massive+Predictions+for+2027%29&lang=en&timestamp=1798562518&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1539">
-          <img src="https://ytcards.demolab.com/?id=TiuKfaFcF7I&title=AI+Is+On+the+Verge+of+a+Total+Explosion+%2815+Massive+Predictions+for+2027%29&lang=en&timestamp=1798562518&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1539" alt="AI Is On the Verge of a Total Explosion (15 Massive Predictions for 2027)" title="AI Is On the Verge of a Total Explosion (15 Massive Predictions for 2027)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wO71OzkQAQg&title=The+Bridge+Ep.+34%3A+Market+Leaders+on+AI&lang=en&timestamp=1798645415&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=686">
+          <img src="https://ytcards.demolab.com/?id=wO71OzkQAQg&title=The+Bridge+Ep.+34%3A+Market+Leaders+on+AI&lang=en&timestamp=1798645415&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=686" alt="The Bridge Ep. 34: Market Leaders on AI" title="The Bridge Ep. 34: Market Leaders on AI">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=xe19Wdcy14Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wppnMmDReNc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xe19Wdcy14Y&title=What+Happens+After+2030%3F...Emma+Says+We+Just+Need+To+Accept+IT%21%21%3F+&lang=en&timestamp=1798566118&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3166">
-          <img src="https://ytcards.demolab.com/?id=xe19Wdcy14Y&title=What+Happens+After+2030%3F...Emma+Says+We+Just+Need+To+Accept+IT%21%21%3F+&lang=en&timestamp=1798566118&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3166" alt="What Happens After 2030?...Emma Says We Just Need To Accept IT!!? " title="What Happens After 2030?...Emma Says We Just Need To Accept IT!!? ">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wppnMmDReNc&title=Did+AI+Just+Make+the+Biggest+Math+Breakthrough+in+History%3F%21&lang=en&timestamp=1798645415&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=661">
+          <img src="https://ytcards.demolab.com/?id=wppnMmDReNc&title=Did+AI+Just+Make+the+Biggest+Math+Breakthrough+in+History%3F%21&lang=en&timestamp=1798645415&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=661" alt="Did AI Just Make the Biggest Math Breakthrough in History?!" title="Did AI Just Make the Biggest Math Breakthrough in History?!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oLAM3V1InaE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=B9m1T-ewQyE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oLAM3V1InaE&title=GPT-7+Is+Coming+%E2%80%94+OpenAI+Just+Revealed+7+Secret+AI+Models&lang=en&timestamp=1798555318&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2511">
-          <img src="https://ytcards.demolab.com/?id=oLAM3V1InaE&title=GPT-7+Is+Coming+%E2%80%94+OpenAI+Just+Revealed+7+Secret+AI+Models&lang=en&timestamp=1798555318&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2511" alt="GPT-7 Is Coming — OpenAI Just Revealed 7 Secret AI Models" title="GPT-7 Is Coming — OpenAI Just Revealed 7 Secret AI Models">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=B9m1T-ewQyE&title=The+Architecture+Behind+AI%3A+Transformers%2C+Tokens+%26+Reasoning+%7C+AI+System+Design+Course+%232&lang=en&timestamp=1798652615&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1709">
+          <img src="https://ytcards.demolab.com/?id=B9m1T-ewQyE&title=The+Architecture+Behind+AI%3A+Transformers%2C+Tokens+%26+Reasoning+%7C+AI+System+Design+Course+%232&lang=en&timestamp=1798652615&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1709" alt="The Architecture Behind AI: Transformers, Tokens & Reasoning | AI System Design Course #2" title="The Architecture Behind AI: Transformers, Tokens & Reasoning | AI System Design Course #2">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Y7LqSzkysgQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=H496kX8_zmA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Y7LqSzkysgQ&title=2026+Update&lang=en&timestamp=1798569718&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=82">
-          <img src="https://ytcards.demolab.com/?id=Y7LqSzkysgQ&title=2026+Update&lang=en&timestamp=1798569718&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=82" alt="2026 Update" title="2026 Update">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=H496kX8_zmA&title=TOP+300+Breakthroughs+of+2026+in+Technology%2C+Science+And+Artificial+Intelligence&lang=en&timestamp=1798649015&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7981">
+          <img src="https://ytcards.demolab.com/?id=H496kX8_zmA&title=TOP+300+Breakthroughs+of+2026+in+Technology%2C+Science+And+Artificial+Intelligence&lang=en&timestamp=1798649015&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7981" alt="TOP 300 Breakthroughs of 2026 in Technology, Science And Artificial Intelligence" title="TOP 300 Breakthroughs of 2026 in Technology, Science And Artificial Intelligence">
         </picture>
       </a>
     </td>
